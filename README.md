@@ -1,4 +1,3 @@
-```markdown
 # YTP+ Deluxe Edition — Python + FFmpeg (Tkinter GUI)
 
 A starter project for creating YouTube Poop (YTP)-style remixes using Python + FFmpeg with a simple Tkinter GUI.
