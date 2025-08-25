@@ -1,0 +1,24 @@
+{
+  "YTP_Deluxe_Complete": {
+    "effects": [
+      "random_sound",
+      "reverse",
+      "speed",
+      "chorus",
+      "pitch",
+      "stutter",
+      "earrape",
+      "invert",
+      "mirror",
+      "frameshuffle",
+      "rainbow"
+    ],
+    "probability": 70,
+    "max_level": 85
+  },
+  "Classic_Nostalgia": {
+    "effects": ["speed", "pitch", "random_sound"],
+    "probability": 60,
+    "max_level": 55
+  }
+}
